@@ -1,0 +1,199 @@
+{
+ "SEC": {
+  "HOOK": {
+   "name": "HOOK",
+   "t0": 0,
+   "t1": 7.18,
+   "dur": 7.18,
+   "mood": "Misterioso"
+  },
+  "RIFLE": {
+   "name": "RIFLE",
+   "t0": 7.18,
+   "t1": 10.79,
+   "dur": 3.6099999999999994,
+   "mood": "Misterioso"
+  },
+  "CARD1": {
+   "name": "CARD1",
+   "t0": 10.79,
+   "t1": 15.88,
+   "dur": 5.090000000000002,
+   "mood": "rolled chord"
+  },
+  "TOWN": {
+   "name": "TOWN",
+   "t0": 15.88,
+   "t1": 19.56,
+   "dur": 3.679999999999998,
+   "mood": "curious, clock spins"
+  },
+  "COBBLER": {
+   "name": "COBBLER",
+   "t0": 19.56,
+   "t1": 27.02,
+   "dur": 7.460000000000001,
+   "mood": "Lament (stride, minor)"
+  },
+  "PRISON": {
+   "name": "PRISON",
+   "t0": 27.02,
+   "t1": 30.25,
+   "dur": 3.2300000000000004,
+   "mood": "Lament, colder"
+  },
+  "DOORS": {
+   "name": "DOORS",
+   "t0": 30.25,
+   "t1": 33.22,
+   "dur": 2.969999999999999,
+   "mood": "doors slam"
+  },
+  "IDEA": {
+   "name": "IDEA",
+   "t0": 33.22,
+   "t1": 34.9,
+   "dur": 1.6799999999999997,
+   "mood": "Idea (grace notes)"
+  },
+  "STALL": {
+   "name": "STALL",
+   "t0": 34.9,
+   "t1": 39.75,
+   "dur": 4.850000000000001,
+   "mood": "piece by piece (plinks)"
+  },
+  "STREET": {
+   "name": "STREET",
+   "t0": 39.75,
+   "t1": 45.71,
+   "dur": 5.960000000000001,
+   "mood": "Maestoso march"
+  },
+  "OBEY": {
+   "name": "OBEY",
+   "t0": 45.71,
+   "t1": 53.85,
+   "dur": 8.14,
+   "mood": "march, salute chord"
+  },
+  "TRAIN": {
+   "name": "TRAIN",
+   "t0": 53.85,
+   "t1": 56.42,
+   "dur": 2.5700000000000003,
+   "mood": "Hurry (galop)"
+  },
+  "RATHAUS": {
+   "name": "RATHAUS",
+   "t0": 56.42,
+   "t1": 60.6,
+   "dur": 4.18,
+   "mood": "Hurry"
+  },
+  "CASH": {
+   "name": "CASH",
+   "t0": 60.6,
+   "t1": 63.34,
+   "dur": 2.740000000000002,
+   "mood": "Hurry, coins"
+  },
+  "CALM": {
+   "name": "CALM",
+   "t0": 63.34,
+   "t1": 68.01,
+   "dur": 4.670000000000002,
+   "mood": "SILENCE, then the wink"
+  },
+  "CARD2": {
+   "name": "CARD2",
+   "t0": 68.01,
+   "t1": 69.45,
+   "dur": 1.4399999999999977,
+   "mood": "Scherzo"
+  },
+  "PASS": {
+   "name": "PASS",
+   "t0": 69.45,
+   "t1": 74.02,
+   "dur": 4.569999999999993,
+   "mood": "Scherzo, glissando down"
+  },
+  "JAIL": {
+   "name": "JAIL",
+   "t0": 74.02,
+   "t1": 78.09,
+   "dur": 4.070000000000007,
+   "mood": "minor second, stamp"
+  },
+  "LAUGH": {
+   "name": "LAUGH",
+   "t0": 78.09,
+   "t1": 80.33,
+   "dur": 2.239999999999995,
+   "mood": "gay finale"
+  },
+  "KAISER": {
+   "name": "KAISER",
+   "t0": 80.33,
+   "t1": 83.46,
+   "dur": 3.1299999999999955,
+   "mood": "gay finale, pardon stamp"
+  },
+  "STAR": {
+   "name": "STAR",
+   "t0": 83.46,
+   "t1": 87.25,
+   "dur": 3.7900000000000063,
+   "mood": "gay finale, flashes"
+  },
+  "CARD3": {
+   "name": "CARD3",
+   "t0": 87.25,
+   "t1": 89.98,
+   "dur": 2.730000000000004,
+   "mood": "Maestoso reprise"
+  },
+  "END": {
+   "name": "END",
+   "t0": 89.98,
+   "t1": 100.6,
+   "dur": 10.61999999999999,
+   "mood": "the uniform theme, broad"
+  }
+ },
+ "HIT": {
+  "irisOpen": 0.15,
+  "card1": 10.79,
+  "clockSpin": 17.2,
+  "bars": 24.62,
+  "idea": 33.6,
+  "helmet": 36,
+  "coat": 37.3,
+  "sabre": 38.5,
+  "march": 41.61,
+  "halt": 44.3,
+  "salute": 49.3,
+  "turn": 50.4,
+  "train": 53.85,
+  "whistle": 54.2,
+  "surround": 56.6,
+  "mayor": 58.6,
+  "coins": 62.3,
+  "silence": 63.34,
+  "glance": 66.55,
+  "card2": 68.01,
+  "sign": 71.3,
+  "stamp4": 76.6,
+  "pardon": 82.4,
+  "flash1": 83.7,
+  "flash2": 84.9,
+  "flash3": 86.2,
+  "card3": 87.25,
+  "irisClose": 95.9,
+  "lastWord": 97.35,
+  "burn": 98.45,
+  "curtainOut": 99.1
+ },
+ "DUR": 100.6
+}

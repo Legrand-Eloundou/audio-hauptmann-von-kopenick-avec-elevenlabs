@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kurioses aus der Geschichte</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@700;900&family=Old+Standard+TT:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un programme de cinéma muet, sobre et fier
+   IDEA: le carton-titre d'un film de 1920, puis le programme de la semaine
+   PICTURE: un grand carton noir à bordure déco avec le sujet du jour
+   COLOUR and TYPE: noir d'argent, ivoire, un seul rouge (le col de l'uniforme); Playfair Display SC + Old Standard TT
+   LAYOUT: carton en tête, étapes en colonne, calendrier en liste à dates suspendues */
+:root{color-scheme:light dark;--bg:light-dark(#efe8d8,#0e0d0b);--ink:light-dark(#1a1612,#ece5d5);--card:#0e0d0b;--cf:#ece5d5;--red:#a3262a;--mute:light-dark(#5d5448,#a59c8b);--rule:light-dark(#c9bea8,#3a342c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Old Standard TT",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Playfair Display SC",Georgia,serif;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,3vw,34px)}
+.card{background:var(--card);color:var(--cf);border-radius:6px;padding:clamp(28px,6vw,72px) clamp(20px,5vw,64px);position:relative;text-align:center;min-height:340px;display:flex;flex-direction:column;justify-content:center}
+.card::before{content:"";position:absolute;inset:14px;border:2px solid var(--cf);border-radius:3px;pointer-events:none}
+.card::after{content:"";position:absolute;inset:26px;border:5px double var(--cf);opacity:.55;pointer-events:none}
+.card .k{font-style:italic;font-size:19px;opacity:.85}
+.card h1{font-size:clamp(30px,5vw,52px);margin:.35em 0}
+.card .d{font-size:17px}.card .d b{color:#e7a0a2}
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+ol.steps{padding:0;margin:0;list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;padding:12px 0 12px 52px;border-top:1px solid var(--rule);position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:36px;height:36px;border-radius:50%;background:var(--card);color:var(--cf);font:700 17px/36px "Playfair Display SC",serif;text-align:center}
+ol.steps b{font-family:"Playfair Display SC",serif;font-weight:700}
+.cal{list-style:none;margin:0;padding:0}
+.cal li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+.cal time{font-family:"Playfair Display SC",serif;font-weight:700;white-space:nowrap}
+.cal li.today time{color:var(--red)}
+.note{color:var(--mute);font-size:15px}
+details{margin-top:18px}summary{cursor:pointer;font-family:"Playfair Display SC",serif;min-height:44px;display:flex;align-items:center}
+code{font-size:14px;overflow-wrap:anywhere}
+</style></head><body>
+<section class="band"><div class="card">
+ <div class="k">Kurioses aus der Geschichte · vidéo du jour</div>
+ <h1 id="today">…</h1>
+ <div class="d" id="when">…</div>
+</div></section>
+<section class="band grid">
+ <div>
+  <h2>Comment ça marche</h2>
+  <ol class="steps">
+   <li><b>Le sujet</b> : chaque jour à 13 h 17 (heure de Paris), une session cloud démarre et prend le sujet du jour dans la liste.</li>
+   <li><b>Le script</b> : un texte TikTok en allemand de 1 min 10 à 1 min 45, avec accroche et boucle, puis les balises d'émotion.</li>
+   <li><b>La voix</b> : une seule génération ElevenLabs en <b>mode économie</b> (eleven_v4_turbo, voix Markus), soit environ 1 500 à 2 000 caractères.</li>
+   <li><b>Le calage</b> : les pauses de la voix servent à placer chaque plan et chaque sous-titre, sans transcription payante.</li>
+   <li><b>Le film</b> : style 1920s Silent Film, vertical 1080×1920, personnages et décors dessinés en code, un seul objet en couleur.</li>
+   <li><b>Le son</b> : piano de cinéma muet original, projecteur, effets sonores, mixage à −14 LUFS.</li>
+   <li><b>La livraison</b> : la vidéo finie vous est envoyée et une notification arrive sur votre téléphone.</li>
+  </ol>
+  <p class="note">Chaque production prend environ 45 à 60 minutes. Le kit de fabrication (code, mode d'emploi) est rangé dans les fichiers de cette page, dans <code>kit/</code>.</p>
+ </div>
+ <div>
+  <h2>Les 14 prochains jours</h2>
+  <ul class="cal" id="cal"></ul>
+  <details><summary>Les 40 sujets du cycle</summary><ol id="all" class="note"></ol></details>
+ </div>
+</section>
+<script>{
+const T=["Der Kartoffelbefehl: Friedrich der Große ließ Kartoffelfelder bewachen, damit die Bauern sie stehlen (1756)", "Die Tanzwut von Straßburg 1518: Hunderte tanzten wochenlang, der Rat ließ Musiker spielen", "Der Mauerfall 1989: Schabowskis Zettel — „ab sofort, unverzüglich“", "Kaspar Hauser: der rätselhafte Findling von Nürnberg (1828)", "Der „Kartoffelkrieg“ 1778/79: der Bayerische Erbfolgekrieg ohne echte Schlacht", "Ludwig II.: der Märchenkönig, Neuschwanstein und die Schulden", "Der Kluge Hans: das Pferd, das (scheinbar) rechnen konnte, Berlin 1904", "Der Rattenfänger von Hameln: 130 Kinder verschwanden 1284 — was steckt dahinter?", "Die Rosinenbomber: Süßigkeiten an kleinen Fallschirmen über Berlin (1948)", "Die Currywurst: Herta Heuwer, Berlin 1949, Ketchup gegen britisches Currypulver", "Gummibärchen: Hans Riegel, Bonn 1922 — erst „Tanzbären“", "Das Oktoberfest: eigentlich eine Hochzeitsfeier 1810", "Bonn statt Frankfurt: wie Bonn 1949 Hauptstadt wurde", "Die Bielefeld-Verschwörung: die Stadt, die es angeblich nicht gibt (1994)", "Der Trabant: Karosserie aus Kunststoff, über zehn Jahre Wartezeit", "Der Kölner Dom: 632 Jahre Bauzeit, ein Kran stand Jahrhunderte auf dem Turm", "Der Eiserne Gustav: mit der Pferdedroschke von Berlin nach Paris (1928)", "Tuffi: der Elefant, der aus der Wuppertaler Schwebebahn sprang (1950)", "Bernauer Straße 1961: Flucht aus dem Fenster in den Westen", "Die Ballonflucht 1979: zwei Familien flogen mit einem selbstgenähten Heißluftballon", "Tunnel 57: die größte Tunnelflucht unter der Berliner Mauer (1964)", "Karl Drais' Laufmaschine 1817: das Fahrrad wegen eines Jahres ohne Sommer", "Bertha Benz 1888: die erste Fernfahrt, Benzin aus der Apotheke in Wiesloch", "Gutenberg: der Erfinder des Buchdrucks verlor seine Werkstatt an den Geldgeber", "Helgoland gegen Sansibar: der „Tausch“ von 1890", "Die Mauerkaninchen: Hasen im Todesstreifen von Berlin", "Das Ampelmännchen: wie ein DDR-Symbol die Wende überlebte", "Das Bernsteinzimmer: Preußens Geschenk an Russland und sein spurloses Verschwinden", "Das Wunder von Bern 1954: Schraubstollen und Regen", "Adidas gegen Puma: zwei Brüder, eine geteilte Stadt (Herzogenaurach)", "Fröbel 1840: wie der „Kindergarten“ erfunden wurde", "Röntgen 1895: die zufällige Entdeckung und die Hand seiner Frau", "Margarete Steiff und der Teddybär (1902)", "Die Kaffeeriecher: Friedrich der Große und das Kaffeeverbot (1781)", "Das Reinheitsgebot von 1516", "Der BER: ein Flughafen, neun Jahre zu spät", "Levi Strauss aus Buttenheim: der Franke, der die Jeans erfand", "Luther auf der Wartburg: als „Junker Jörg“ übersetzte er das Neue Testament in elf Wochen", "Der Adventskranz: Johann Hinrich Wichern, Hamburg 1839, mit 24 Kerzen", "Der Weihnachtsfrieden 1914: Fußball zwischen den Schützengräben"];
+const doy=d=>{const s=new Date(d.getFullYear(),0,1);return Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-s)/864e5)};
+const pick=d=>T[doy(d)%T.length];
+const f=d=>d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'});
+const now=new Date();
+document.getElementById('today').textContent=pick(now).split(':')[0];
+document.getElementById('when').textContent=pick(now).includes(':')?pick(now).split(':').slice(1).join(':').trim():'';
+const cal=document.getElementById('cal');
+for(let i=0;i<14;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);const li=document.createElement('li');if(!i)li.className='today';const t=document.createElement('time');t.textContent=i?f(d):"Aujourd'hui";const s=document.createElement('span');s.textContent=pick(d);li.append(t,s);cal.append(li)}
+const all=document.getElementById('all');T.forEach(x=>{const li=document.createElement('li');li.textContent=x;all.append(li)});
+}</script></body></html>

@@ -1,0 +1,14 @@
+Der Hauptmann von Köpenick — vertical film (1080×1920, 24 fps)
+
+Voice-over: the user's own recording, generated with ElevenLabs (model eleven_v4, voice "Markus"),
+  used under the user's ElevenLabs account terms.
+Music: original score written for this film in code (music/score.py).
+  Samples (CC0 1.0): VS Chamber Orchestra: Community Edition, upright piano (Versilian Studios / Sam Gossner),
+  github.com/sgossner/VSCO-2-CE.
+Sound effects and projector ambience: synthesized procedurally (mix.py); no third-party recordings.
+Fonts (SIL Open Font License 1.1, fonts/OFL*.txt):
+  Old Standard TT (Alexey Kryukov), Playfair Display / Playfair Display SC (Claus Eggers Sørensen) — google/fonts.
+Drawing engine (ink, redraw, film print, intertitles, figure rig): the Lemo-Opuscar style library,
+  1920s Silent Film style (engine/), under the library's licence (see its LICENSE / LICENSES).
+All characters, sets and props are original drawings made in code. Historical subject: Wilhelm Voigt,
+  the "Captain of Köpenick" (1906); the Kaiser figure is a generic period caricature, not a portrait.

@@ -1,0 +1,17 @@
+# rendered output and scratch files (regenerate with the scripts)
+*.mp4
+*.wav
+*.part
+*.log
+out/
+stills/
+chk/
+sheet*.jpg
+# fonts and library engine copies (reinstall them)
+*.ttf
+node_modules/
+__pycache__/
+*.pyc
+# secrets
+.env*
+*.pem

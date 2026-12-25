@@ -1,0 +1,9 @@
+#!/bin/sh
+# Picture-only rebuild (colour version): the audio is the SAME out/mix.wav as the silent-film version (no new voice credits).
+set -e
+LIB=${LIB:-/root/lemo-opuscar}; export LIB; HERE=$(cd "$(dirname "$0")" && pwd); export PATH=/root/ffbin:$PATH
+cd "$LIB"
+LEMO_ANGLE=swiftshader node core/render/video.mjs "$HERE" --fps 24 --workers 4 --size 1080x1920 --out "$HERE/out/video.mp4"
+sh core/render/mux.sh "$HERE/out/video.mp4" "$HERE/out/mix.wav" "$HERE/out/master.mp4" 24 0
+ffmpeg -loglevel error -i "$HERE/out/master.mp4" -c:v libx264 -preset slow -crf 26 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart -y "$HERE/${NAME:-film}.mp4"
+LEMO_ANGLE=swiftshader node core/render/still.mjs "$HERE" 0.6 --size 1080x1920 --out "$HERE/out" --prefix p_ && cp "$HERE/out/p_0.6.jpg" "$HERE/poster.jpg"

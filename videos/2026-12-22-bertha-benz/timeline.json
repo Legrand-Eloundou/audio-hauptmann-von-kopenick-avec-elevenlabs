@@ -1,0 +1,166 @@
+{
+ "SEC": {
+  "HOOK": {
+   "name": "HOOK",
+   "t0": 0,
+   "t1": 5.7,
+   "dur": 5.7
+  },
+  "REHOOK": {
+   "name": "REHOOK",
+   "t0": 5.7,
+   "t1": 8.9,
+   "dur": 3.2
+  },
+  "MANNHEIM": {
+   "name": "MANNHEIM",
+   "t0": 8.9,
+   "t1": 12.3,
+   "dur": 3.4000000000000004
+  },
+  "BERTHA": {
+   "name": "BERTHA",
+   "t0": 12.3,
+   "t1": 14.6,
+   "dur": 2.299999999999999
+  },
+  "CARL": {
+   "name": "CARL",
+   "t0": 14.6,
+   "t1": 18.5,
+   "dur": 3.9000000000000004
+  },
+  "IDEA": {
+   "name": "IDEA",
+   "t0": 18.5,
+   "t1": 20.5,
+   "dur": 2
+  },
+  "DAWN": {
+   "name": "DAWN",
+   "t0": 20.5,
+   "t1": 26.5,
+   "dur": 6
+  },
+  "GOAL": {
+   "name": "GOAL",
+   "t0": 26.5,
+   "t1": 32.15,
+   "dur": 5.649999999999999
+  },
+  "FUEL": {
+   "name": "FUEL",
+   "t0": 32.15,
+   "t1": 35.9,
+   "dur": 3.75
+  },
+  "PHARMACY": {
+   "name": "PHARMACY",
+   "t0": 35.9,
+   "t1": 41.85,
+   "dur": 5.950000000000003
+  },
+  "QUESTION": {
+   "name": "QUESTION",
+   "t0": 41.85,
+   "t1": 46.2,
+   "dur": 4.350000000000001
+  },
+  "HATPIN": {
+   "name": "HATPIN",
+   "t0": 46.2,
+   "t1": 50.6,
+   "dur": 4.399999999999999
+  },
+  "GARTER": {
+   "name": "GARTER",
+   "t0": 50.6,
+   "t1": 54.3,
+   "dur": 3.6999999999999957
+  },
+  "BRAKES": {
+   "name": "BRAKES",
+   "t0": 54.3,
+   "t1": 58.1,
+   "dur": 3.8000000000000043
+  },
+  "HILL": {
+   "name": "HILL",
+   "t0": 58.1,
+   "t1": 60.1,
+   "dur": 2
+  },
+  "ARRIVE": {
+   "name": "ARRIVE",
+   "t0": 60.1,
+   "t1": 62.25,
+   "dur": 2.1499999999999986
+  },
+  "TELEGRAM": {
+   "name": "TELEGRAM",
+   "t0": 62.25,
+   "t1": 64.75,
+   "dur": 2.5
+  },
+  "FAMOUS": {
+   "name": "FAMOUS",
+   "t0": 64.75,
+   "t1": 69.75,
+   "dur": 5
+  },
+  "LESSON": {
+   "name": "LESSON",
+   "t0": 69.75,
+   "t1": 74.95,
+   "dur": 5.200000000000003
+  },
+  "SIGN": {
+   "name": "SIGN",
+   "t0": 74.95,
+   "t1": 80.5,
+   "dur": 5.549999999999997
+  }
+ },
+ "HIT": {
+  "c1": 1.53,
+  "c2": 2.92,
+  "c3": 4.08,
+  "warte": 5.83,
+  "verrueckt": 7.1,
+  "jahr": 10.38,
+  "alter": 13.39,
+  "erfunden": 16.15,
+  "niemand": 17.24,
+  "idee": 19.8,
+  "soehne": 22.69,
+  "werkstatt": 24.2,
+  "ohne": 25.05,
+  "pforzheim": 28.25,
+  "nie": 30.14,
+  "sprit": 33.45,
+  "tank": 34.36,
+  "wiesloch": 36.26,
+  "apotheke": 38.92,
+  "erste": 40.13,
+  "question": 41.99,
+  "write": 44.36,
+  "leitung": 47.02,
+  "hutnadel": 49.57,
+  "kabel": 50.97,
+  "strumpf": 53.31,
+  "bremsen": 54.66,
+  "schuster": 56.27,
+  "leder": 57.04,
+  "berg": 58.6,
+  "ankunft": 61.33,
+  "telegramm": 63.25,
+  "da": 64.39,
+  "auto": 66.34,
+  "besser": 67.92,
+  "lesson": 69.91,
+  "courage": 71.69,
+  "signoff": 75.11,
+  "end": 78.4
+ },
+ "DUR": 80.5
+}
